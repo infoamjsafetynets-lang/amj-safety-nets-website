@@ -44,6 +44,13 @@ const GALLERY_ITEMS: GalleryPhotoItem[] = [
   { id: 23, title: "Panoramic Glass Wire Array", cat: "Window Grills", path: "/images/amj-window-invisible-grill-hyderabad-3.webp", pos: "object-[50%_26%]", alt: "Full-height glass window bay guarded by slender SS316 strands" },
   { id: 24, title: "Border Cord Tensioning", cat: "Site Crew", path: "/images/amj-installation-team-hyderabad-1.webp", pos: "object-[50%_20%]", alt: "Installer tightening perimeter tension cord on a residential veranda" },
   { id: 25, title: "Anchor Spacing Check", cat: "Site Crew", path: "/images/amj-installation-team-hyderabad-2.webp", pos: "object-[50%_22%]", alt: "Technician reviewing stainless hook alignment prior to lacing net" },
+  { id: 26, title: "Parapet Bird Spike Strip", cat: "Bird Spikes", path: "/images/amj-bird-spikes-hyderabad-1.webp", pos: "object-[50%_26%]", alt: "Blunt polycarbonate bird spike row secured on an exterior ledge" },
+  { id: 27, title: "Multi-Prong Ledge Deterrent", cat: "Bird Spikes", path: "/images/amj-bird-spikes-hyderabad-2.webp", alt: "Close look at multi-angle stainless spikes guarding flat ledges" },
+  { id: 28, title: "Six-Rod Pulley Hanger", cat: "Cloth Hangers", path: "/images/amj-cloth-hanger-hyderabad-2.webp", alt: "Overhead stainless cloth drying rods fitted along a bright balcony soffit" },
+  { id: 29, title: "Balcony Ceiling Drying Line", cat: "Cloth Hangers", path: "/images/amj-cloth-hanger-hyderabad-3.webp", pos: "object-[50%_26%]", alt: "Overhead cloth hanger installed neatly inside a pigeon-netted utility balcony" },
+  { id: 30, title: "Rooftop Boundary Sports Net", cat: "Sports & Monkey", path: "/images/amj-sports-net-hyderabad-1.webp", alt: "High perimeter sports netting enclosing an outdoor multi-sport court" },
+  { id: 31, title: "Practice Cage Cricket Net", cat: "Sports & Monkey", path: "/images/amj-cricket-practice-net-hyderabad-1.webp", alt: "Braided cricket batting cage net suspended on tension guide cables" },
+  { id: 32, title: "Heavy Terrace Monkey Mesh", cat: "Sports & Monkey", path: "/images/amj-monkey-safety-net-hyderabad-1.webp", pos: "object-[50%_24%]", alt: "Thick high-tenacity HDPE netting enclosing a residential balcony against monkeys" },
 ];
 
 export default function GalleryPage() {

@@ -144,23 +144,28 @@ export default function Header() {
                 <ChevronIcon />
               </button>
 
-              <div className="absolute left-0 top-full pt-2 w-72 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-200 z-50">
-                <ul className="bg-white rounded-2xl shadow-[0_12px_32px_rgba(31,41,51,0.14)] border border-gray-100 p-2.5 flex flex-col gap-0.5">
-                  <li className="px-3 py-1.5 text-[11px] font-bold text-[#0B4F6C] bg-[#E8F3F6] rounded-lg uppercase tracking-wider mb-1">
-                    Residential Systems
-                  </li>
-                  {SERVICES.map((svc) => (
-                    <li key={svc.slug}>
-                      <Link
-                        href={`/${svc.slug}`}
-                        className="px-3 py-2 rounded-xl hover:bg-[#FAFAFA] text-[#1F2933] hover:text-[#0B4F6C] transition-colors text-[13.5px] font-medium flex items-center justify-between"
-                      >
-                        <span>{svc.title}</span>
-                        <span aria-hidden="true" className="text-xs text-gray-400">›</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+              <div className="absolute left-0 top-full pt-2 w-[480px] opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-200 z-50">
+                <div className="bg-white rounded-2xl shadow-[0_12px_32px_rgba(31,41,51,0.14)] border border-gray-100 p-3 space-y-2">
+                  <div className="px-3 py-1.5 text-[11px] font-bold text-[#0B4F6C] bg-[#E8F3F6] rounded-lg uppercase tracking-wider flex items-center justify-between">
+                    <span>All {SERVICES.length} Residential &amp; Turf Systems</span>
+                    <Link href="/#services" className="text-[10px] underline">
+                      View Grid
+                    </Link>
+                  </div>
+                  <ul className="grid grid-cols-2 gap-1">
+                    {SERVICES.map((svc) => (
+                      <li key={svc.slug}>
+                        <Link
+                          href={`/${svc.slug}`}
+                          className="px-3 py-2 rounded-xl hover:bg-[#FAFAFA] text-[#1F2933] hover:text-[#0B4F6C] transition-colors text-[13px] font-medium flex items-center justify-between"
+                        >
+                          <span>{svc.title}</span>
+                          <span aria-hidden="true" className="text-xs text-gray-400">›</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </div>
 

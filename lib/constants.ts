@@ -82,6 +82,84 @@ export const SERVICES = [
       "apartment window wire grill",
     ],
   },
+  {
+    slug: "duct-area-safety-nets",
+    title: "Duct Area Safety Nets",
+    category: "Safety Nets",
+    shortDesc:
+      "Vertical open-shaft netting spanning plumbing chases and multi-floor ventilation wells to stop bird nesting and debris drops.",
+    icon: "duct",
+    keywords: [
+      "duct area safety nets hyderabad",
+      "ventilation shaft netting",
+      "apartment duct pigeon net",
+    ],
+  },
+  {
+    slug: "monkey-safety-nets",
+    title: "Monkey Safety Nets",
+    category: "Safety Nets",
+    shortDesc:
+      "Heavy high-tenacity braided enclosures anchored securely around perimeter terraces, duplex decks, and green-belt homes.",
+    icon: "monkey",
+    keywords: [
+      "monkey safety nets hyderabad",
+      "heavy duty terrace netting",
+      "monkey barrier balcony mesh",
+    ],
+  },
+  {
+    slug: "pigeon-bird-spikes",
+    title: "Anti-Bird Spikes",
+    category: "Bird & Utility",
+    shortDesc:
+      "Blunt-tipped polycarbonate and stainless base strips mounted on AC tops, compound parapets, and signage ledges to deter perching.",
+    icon: "spikes",
+    keywords: [
+      "anti bird spikes hyderabad",
+      "pigeon spikes for balcony ledge",
+      "ac unit bird deterrent strips",
+    ],
+  },
+  {
+    slug: "ceiling-cloth-hangers",
+    title: "Ceiling Cloth Hangers",
+    category: "Bird & Utility",
+    shortDesc:
+      "Pulley-operated overhead drying rods fixed to balcony soffits so laundry dries smoothly above floor walking space.",
+    icon: "hanger",
+    keywords: [
+      "ceiling cloth hangers hyderabad",
+      "pulley clothes drying rack",
+      "balcony ceiling cloth stand",
+    ],
+  },
+  {
+    slug: "sports-nets",
+    title: "Sports Nets",
+    category: "Bird & Utility",
+    shortDesc:
+      "Weather-stabilized nylon boundary netting custom-rigged for residential turf zones, box-cricket arenas, and rooftop courts.",
+    icon: "sports",
+    keywords: [
+      "sports nets hyderabad",
+      "turf enclosure netting",
+      "badminton football barrier net",
+    ],
+  },
+  {
+    slug: "cricket-practice-nets",
+    title: "Cricket Practice Nets",
+    category: "Bird & Utility",
+    shortDesc:
+      "Heavy-impact braided polymer practice cages built for school grounds, academy turf lanes, and terrace batting enclosures.",
+    icon: "cricket",
+    keywords: [
+      "cricket practice nets hyderabad",
+      "cricket batting cage net",
+      "rooftop cricket pitch netting",
+    ],
+  },
 ] as const;
 
 // [CONFIRM WITH CLIENT] Proposed 12 Hyderabad launch localities.

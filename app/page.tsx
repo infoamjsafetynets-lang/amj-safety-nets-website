@@ -67,11 +67,42 @@ const SERVICE_CARD_MEDIA: Record<string, { path: string; alt: string; pos?: stri
     alt: "Slim nylon-coated SS316 window safety cables fitted beside sliding glass frames",
     pos: "object-[50%_26%]",
   },
+  "duct-area-safety-nets": {
+    path: "/images/amj-duct-safety-net-hyderabad-1.webp",
+    alt: "Vertical apartment ventilation duct enclosed with continuous polymer mesh",
+    pos: "object-[50%_26%]",
+  },
+  "monkey-safety-nets": {
+    path: "/images/amj-monkey-safety-net-hyderabad-1.webp",
+    alt: "Heavy braided HDPE monkey safety netting fastened tightly across a terrace",
+    pos: "object-[50%_24%]",
+  },
+  "pigeon-bird-spikes": {
+    path: "/images/amj-bird-spikes-hyderabad-1.webp",
+    alt: "Blunt-tipped anti-bird spike strips installed along an exterior balcony sill",
+    pos: "object-[50%_26%]",
+  },
+  "ceiling-cloth-hangers": {
+    path: "/images/amj-cloth-hanger-hyderabad-2.webp",
+    alt: "Pulley-operated stainless ceiling cloth drying rods above a clean balcony floor",
+    pos: "object-center",
+  },
+  "sports-nets": {
+    path: "/images/amj-sports-net-hyderabad-1.webp",
+    alt: "Tall weather-stabilized boundary sports netting enclosing an outdoor play zone",
+    pos: "object-center",
+  },
+  "cricket-practice-nets": {
+    path: "/images/amj-cricket-practice-net-hyderabad-1.webp",
+    alt: "Heavy knotted cricket practice net cage rigged cleanly along overhead guide cables",
+    pos: "object-center",
+  },
 };
 
 export default function HomePage() {
   const netServices = SERVICES.filter((s) => s.category === "Safety Nets");
   const grillServices = SERVICES.filter((s) => s.category === "Invisible Grills");
+  const utilityAndSportsServices = SERVICES.filter((s) => s.category === "Bird & Utility");
 
   const faqItems = FAQS.map((item) => ({
     question: item.question,
@@ -111,23 +142,39 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* 3. Core Services Section (6 Confirmed Services) */}
-      <section className="py-16 md:py-22 bg-white">
+      {/* 3. Full Service Catalog Section (12 Services) */}
+      <section id="services" className="py-16 md:py-22 bg-white scroll-mt-20">
         <div className="max-w-7xl mx-auto px-4 space-y-14">
-          <div className="max-w-3xl">
-            <span className="inline-block bg-[#E8F3F6] text-[#0B4F6C] border border-[#0B4F6C]/20 text-xs font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">
-              Six Core Protection Systems
-            </span>
-            <h2 className="font-heading text-3xl md:text-4xl font-extrabold text-[#1F2933] tracking-tight leading-tight">
-              Safety Netting &amp; Invisible Grills Fitted for {SITE.city} Homes
-            </h2>
-            <p className="mt-3 text-[#4B5563] text-sm md:text-base leading-relaxed">
-              Whether your flat has glass balustrades, open utility ledges, or wide sliding windows, {SITE.name} fits custom-measured barriers without blocking sunlight or airflow.
-            </p>
+          <div className="space-y-6">
+            <div className="max-w-3xl">
+              <span className="inline-block bg-[#E8F3F6] text-[#0B4F6C] border border-[#0B4F6C]/20 text-xs font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">
+                {SERVICES.length} Residential &amp; Utility Services
+              </span>
+              <h2 className="font-heading text-3xl md:text-4xl font-extrabold text-[#1F2933] tracking-tight leading-tight">
+                Safety Nets, Grills, Bird Spikes &amp; Hangers in {SITE.city}
+              </h2>
+              <p className="mt-3 text-[#4B5563] text-sm md:text-base leading-relaxed">
+                From balcony protection nets and SS316 invisible grills to anti-bird spikes, pulley cloth hangers, duct netting, monkey enclosures, and rooftop sports cages—pick any service below or compare categories.
+              </p>
+            </div>
+
+            {/* Quick-Jump Buttons for All 12 Services */}
+            <div className="flex flex-wrap gap-2.5" aria-label="Quick service shortcuts">
+              {SERVICES.map((svc) => (
+                <Link
+                  key={svc.slug}
+                  href={`/${svc.slug}`}
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#FAFAFA] hover:bg-[#0B4F6C] text-[#1F2933] hover:text-white border border-gray-200 hover:border-[#0B4F6C] text-xs font-bold transition-colors shadow-2xs"
+                >
+                  <span>{svc.title}</span>
+                  <span aria-hidden="true" className="opacity-70">→</span>
+                </Link>
+              ))}
+            </div>
           </div>
 
-          {/* Group 1: Safety Nets (4 Services) */}
-          <div>
+          {/* Group 1: Safety Nets (6 Services) */}
+          <div id="safety-nets">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gray-200 pb-3 mb-7">
               <h3 className="font-heading text-xl md:text-2xl font-extrabold text-[#1F2933]">
                 Safety Netting Installations
@@ -136,7 +183,7 @@ export default function HomePage() {
                 UV-Treated Nylon &amp; HDPE
               </span>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {netServices.map((s, idx) => {
                 const media = SERVICE_CARD_MEDIA[s.slug];
                 return (
@@ -177,6 +224,35 @@ export default function HomePage() {
                     slug={s.slug}
                     category={s.category}
                     featured
+                    imagePath={media?.path}
+                    imageAlt={media?.alt}
+                    imagePosition={media?.pos}
+                  />
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Group 3: Bird Spikes, Cloth Hangers & Sports Nets (4 Services) */}
+          <div id="bird-hangers-sports">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gray-200 pb-3 mb-7">
+              <h3 className="font-heading text-xl md:text-2xl font-extrabold text-[#1F2933]">
+                Bird Spikes, Cloth Hangers &amp; Sports Nets
+              </h3>
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0B4F6C] bg-[#E8F3F6] px-3 py-1 rounded-full">
+                Utility &amp; Ground Solutions
+              </span>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              {utilityAndSportsServices.map((s) => {
+                const media = SERVICE_CARD_MEDIA[s.slug];
+                return (
+                  <ServiceCard
+                    key={s.slug}
+                    title={s.title}
+                    description={s.shortDesc}
+                    slug={s.slug}
+                    category={s.category}
                     imagePath={media?.path}
                     imageAlt={media?.alt}
                     imagePosition={media?.pos}

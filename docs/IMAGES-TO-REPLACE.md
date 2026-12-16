@@ -28,8 +28,8 @@ Replace each file below with real **AMJ Safety Net** field photographs as they a
 | `amj-pigeon-safety-net-hyderabad-1.webp` | Landscape | Home Service Card, `/pigeon-safety-nets`, `/safety-nets-madhapur`, `/gallery` |
 | `amj-pigeon-safety-net-hyderabad-2.webp` | Portrait | `/pigeon-safety-nets`, `/gallery` |
 | `amj-pigeon-safety-net-hyderabad-3.webp` | Portrait | `/gallery` |
-| `amj-duct-safety-net-hyderabad-1.webp` | Portrait | Home Gallery Strip, `/pigeon-safety-nets`, `/gallery` |
-| `amj-building-safety-net-hyderabad-1.webp` | Portrait | Home Hero Slide 6, `/pigeon-safety-nets`, `/gallery` |
+| `amj-duct-safety-net-hyderabad-1.webp` | Portrait | Home Gallery Strip, Home Card, `/pigeon-safety-nets`, `/duct-area-safety-nets`, `/gallery` |
+| `amj-building-safety-net-hyderabad-1.webp` | Portrait | Home Hero Slide 6, `/pigeon-safety-nets`, `/duct-area-safety-nets`, `/gallery` |
 | `amj-balcony-invisible-grill-hyderabad-1.webp` | Portrait | Home Gallery Strip, `/balcony-invisible-grills`, `/safety-nets-jubilee-hills`, `/gallery` |
 | `amj-balcony-invisible-grill-hyderabad-2.webp` | Square | `/balcony-invisible-grills`, `/safety-nets-banjara-hills`, `/gallery` |
 | `amj-balcony-invisible-grill-hyderabad-3.webp` | Square | Home Hero Slide 2, Home Service Card, `/balcony-invisible-grills`, `/safety-nets-gachibowli`, `/gallery` |
@@ -39,3 +39,12 @@ Replace each file below with real **AMJ Safety Net** field photographs as they a
 | `amj-window-invisible-grill-hyderabad-3.webp` | Portrait | Home Gallery Strip, `/window-invisible-grills`, `/safety-nets-kokapet`, `/gallery` |
 | `amj-installation-team-hyderabad-1.webp` | Portrait | Home About Snapshot, `/gallery` |
 | `amj-installation-team-hyderabad-2.webp` | Portrait | `/about-us`, `/gallery` |
+| `amj-monkey-safety-net-hyderabad-1.webp` | Portrait | Home Card, `/monkey-safety-nets`, `/gallery` |
+| `amj-bird-spikes-hyderabad-1.webp` | Portrait | Home Hero Slide 8, Home Card, `/pigeon-bird-spikes`, `/gallery` |
+| `amj-bird-spikes-hyderabad-2.webp` | Square | `/pigeon-bird-spikes`, `/gallery` |
+| `amj-cloth-hanger-hyderabad-1.webp` | Portrait | `/ceiling-cloth-hangers` |
+| `amj-cloth-hanger-hyderabad-2.webp` | Square | Home Hero Slide 7, Home Card, `/ceiling-cloth-hangers`, `/gallery` |
+| `amj-cloth-hanger-hyderabad-3.webp` | Portrait | `/ceiling-cloth-hangers`, `/gallery` |
+| `amj-cloth-hanger-hyderabad-4.webp` | Portrait | `/ceiling-cloth-hangers` |
+| `amj-sports-net-hyderabad-1.webp` | Landscape | Home Card, `/sports-nets`, `/gallery` |
+| `amj-cricket-practice-net-hyderabad-1.webp` | Landscape | Home Card, `/cricket-practice-nets`, `/gallery` |

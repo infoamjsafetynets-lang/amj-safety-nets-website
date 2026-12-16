@@ -49,6 +49,20 @@ const SHOWCASE_FRAMES = [
     pos: "object-[50%_28%]",
     caption: "Outer apartment openings screened neatly against roosting pigeons",
   },
+  {
+    key: "hangers",
+    label: "Ceiling Cloth Hangers",
+    src: "/images/amj-cloth-hanger-hyderabad-2.webp",
+    pos: "object-center",
+    caption: "Pulley ceiling drying rods keeping narrow balcony walkways clear",
+  },
+  {
+    key: "spikes",
+    label: "Anti-Bird Spikes",
+    src: "/images/amj-bird-spikes-hyderabad-1.webp",
+    pos: "object-[50%_26%]",
+    caption: "Blunt bird deterrent strips shielding outdoor sills and AC tops",
+  },
 ];
 
 function SlideArrow({ direction }: { direction: "left" | "right" }) {
@@ -205,10 +219,10 @@ export default function HeroSlider() {
           </h1>
 
           <p className="text-base sm:text-lg text-[#E8F3F6] mb-8 leading-relaxed max-w-xl">
-            {SITE.name} fits apartment balcony nets, child and pet barriers, anti-pigeon screens, and thin SS316 invisible grills throughout {SITE.city} without dimming rooms.
+            {SITE.name} fits balcony, child, pet, monkey, duct, and sports nets alongside SS316 invisible grills, anti-bird spikes, and ceiling cloth hangers across {SITE.city}.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-3.5 w-full sm:w-auto">
+          <div className="flex flex-col sm:flex-row flex-wrap gap-3.5 w-full sm:w-auto">
             <a
               href={SITE.phoneHref}
               id="hero-call-btn"
@@ -218,11 +232,18 @@ export default function HeroSlider() {
               Dial {SITE.phoneDisplay}
             </a>
             <Link
+              href="/#services"
+              id="hero-services-btn"
+              className="inline-flex items-center justify-center gap-2 px-6 py-4 bg-white text-[#0B4F6C] hover:bg-[#E8F3F6] font-bold text-base sm:text-lg rounded-xl transition-all duration-200"
+            >
+              Explore All Services ↓
+            </Link>
+            <Link
               href="/contact#quote-form"
               id="hero-quote-btn"
-              className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-white text-[#0B4F6C] hover:bg-[#E8F3F6] font-bold text-base sm:text-lg rounded-xl transition-all duration-200"
+              className="inline-flex items-center justify-center gap-2 px-6 py-4 bg-[#07384D]/85 hover:bg-[#07384D] text-white border border-white/25 font-bold text-base sm:text-lg rounded-xl transition-all duration-200"
             >
-              Schedule Home Visit →
+              Book Visit →
             </Link>
           </div>
 
