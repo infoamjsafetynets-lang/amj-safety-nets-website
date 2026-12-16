@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-ocean: #0B4F6C;
+    --color-ocean-dark: #07384D;
+    --color-coral: #F26B5B;
+    --color-mist: #E8F3F6;
+    --color-ink: #1F2933;
+    --color-bg: #FFFFFF;
+    --color-surface: #FAFAFA;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-color: #FFFFFF;
+    color: #1F2933;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading), var(--font-body), system-ui, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 3px solid #0B4F6C;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  .skip-to-content {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    z-index: 9999;
+    background: #0B4F6C;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 0 0 10px 10px;
+    text-decoration: none;
+    transition: top 0.2s;
+  }
+  .skip-to-content:focus {
+    top: 0;
+    outline: 3px solid #F26B5B;
+    outline-offset: 2px;
+  }
+
+  details > summary {
+    list-style: none;
+  }
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-amj-nudge {
+    animation: amj-nudge 4.8s ease-in-out infinite;
+  }
+}
+
+@keyframes amj-nudge {
+  0%, 82%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  86% {
+    transform: rotate(-8deg) scale(1.05);
+  }
+  90% {
+    transform: rotate(8deg) scale(1.05);
+  }
+  94% {
+    transform: rotate(-6deg) scale(1.03);
+  }
+  98% {
+    transform: rotate(4deg) scale(1.01);
+  }
+}

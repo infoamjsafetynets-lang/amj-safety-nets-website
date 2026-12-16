@@ -1,0 +1,13 @@
+locality,housing_type,pin_code,distance_from_base,map_url,primary_service_fit,secondary_service_fit,verified_install,permission_to_publish,notes
+Gachibowli,"High-rise residential towers & gated apartments",[VERIFY],[VERIFY],[VERIFY],balcony-safety-nets,balcony-invisible-grills,false,false,"[VERIFY] Priority area 1 placeholder research; DO NOT create apartment pages without real install, photos, and written permission."
+Kondapur,"Mid-rise family flats & multi-level duplexes",[VERIFY],[VERIFY],[VERIFY],children-safety-nets,balcony-safety-nets,false,false,"[VERIFY] Priority area 2 placeholder research; DO NOT create apartment pages without real install, photos, and written permission."
+Kukatpally,"Multi-storey apartment blocks & independent houses",[VERIFY],[VERIFY],[VERIFY],balcony-safety-nets,pigeon-safety-nets,false,false,"[VERIFY] Priority area 3 placeholder research; DO NOT create apartment pages without real install, photos, and written permission."
+Madhapur,"Compact apartments & mixed-use flats",[VERIFY],[VERIFY],[VERIFY],pigeon-safety-nets,window-invisible-grills,false,false,"[VERIFY] Launch area research; no specific building names added."
+Miyapur,"High-rise residential corridors",[VERIFY],[VERIFY],[VERIFY],balcony-safety-nets,pet-safety-nets,false,false,"[VERIFY] Launch area research; no specific building names added."
+Manikonda,"Gated apartment blocks & stepped villas",[VERIFY],[VERIFY],[VERIFY],pet-safety-nets,children-safety-nets,false,false,"[VERIFY] Launch area research; no specific building names added."
+Banjara Hills,"Contemporary apartments & independent residences",[VERIFY],[VERIFY],[VERIFY],balcony-invisible-grills,window-invisible-grills,false,false,"[VERIFY] Launch area research; no specific building names added."
+Jubilee Hills,"Independent villas & duplex homes",[VERIFY],[VERIFY],[VERIFY],balcony-invisible-grills,children-safety-nets,false,false,"[VERIFY] Launch area research; no specific building names added."
+Kokapet,"Elevated glass-railing residential towers",[VERIFY],[VERIFY],[VERIFY],balcony-invisible-grills,window-invisible-grills,false,false,"[VERIFY] Launch area research; no specific building names added."
+Secunderabad,"Independent houses & classic low-rise apartments",[VERIFY],[VERIFY],[VERIFY],pigeon-safety-nets,balcony-safety-nets,false,false,"[VERIFY] Launch area research; no specific building names added."
+Kompally,"Gated villa layouts & wide terrace homes",[VERIFY],[VERIFY],[VERIFY],balcony-safety-nets,pet-safety-nets,false,false,"[VERIFY] Launch area research; no specific building names added."
+Uppal,"Residential flats & independent floors",[VERIFY],[VERIFY],[VERIFY],balcony-safety-nets,pigeon-safety-nets,false,false,"[VERIFY] Launch area research; no specific building names added."

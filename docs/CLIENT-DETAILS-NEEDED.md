@@ -1,0 +1,40 @@
+# Client Details Still Needed — AMJ Safety Net
+
+Items marked `[CONFIRM WITH CLIENT]` or `[VERIFY]` remain hidden, disabled, or `noindex` until confirmed by the client in writing.
+
+## 1. Identity & Registration `[CONFIRM WITH CLIENT]`
+- **Business Name Spelling:** `"AMJ Safety Net"` (singular) vs `"AMJ Safety Nets"` (plural, matching `amjsafetynets.in`) vs shop board / invoices.
+- **Full Street Address & PIN Code:** Exact address for Footer, Contact page, and `LocalBusiness` JSON-LD (currently city/state only: `Hyderabad, Telangana`).
+- **Secondary Phone WhatsApp Status:** `+91 91821 93282` is configured as call-only unless client confirms WhatsApp is active on it.
+- **Founder in Schema:** Confirm whether `founder: Person ("Kambala Prasad")` should be included in `LocalBusiness` JSON-LD (`SITE.founderConfirmed`).
+- **Business Hours:** Currently `null` (hidden).
+- **GSTIN / Udyam Number:** Currently `null` (hidden).
+
+## 2. Google Business Profile `[CONFIRM WITH CLIENT]`
+- Client currently declined GBP integration; `SITE.gbpUrl` is `null` and omitted from footer/schema/reviews.
+- Earlier reference URL (`https://maps.app.goo.gl/LELSwQwR9FSokYyd7`) is held offline and NOT linked until client shares/approves GBP details.
+
+## 3. Service Areas & Services `[CONFIRM WITH CLIENT]`
+- **12 Proposed Hyderabad Localities (all currently `noindex` & excluded from `sitemap.xml`):**
+  1. Gachibowli (`/safety-nets-gachibowli`)
+  2. Madhapur (`/safety-nets-madhapur`)
+  3. Kondapur (`/safety-nets-kondapur`)
+  4. Kukatpally (`/safety-nets-kukatpally`)
+  5. Miyapur (`/safety-nets-miyapur`)
+  6. Manikonda (`/safety-nets-manikonda`)
+  7. Banjara Hills (`/safety-nets-banjara-hills`)
+  8. Jubilee Hills (`/safety-nets-jubilee-hills`)
+  9. Kokapet (`/safety-nets-kokapet`)
+  10. Secunderabad (`/safety-nets-secunderabad`)
+  11. Kompally (`/safety-nets-kompally`)
+  12. Uppal (`/safety-nets-uppal`)
+  -> Confirm which localities the client genuinely serves (remove any not served, then set `AREAS_CONFIRMED = true` and `confirmed: true` to index and include in `sitemap.xml`).
+- **Services Confirmation:** Confirm whether the 6 core services match all offerings or if any should be added/removed.
+
+## 4. Claims, Pricing, Media & Tracking `[CONFIRM WITH CLIENT]` / `[VERIFY]`
+- **Warranty Years & Terms:** Currently `null` / `false` (hidden).
+- **Promotional Offers:** Currently `active: false` (hidden).
+- **Per-sq.ft Rate Card:** Currently `PRICING_CONFIRMED = false` (WhatsApp-quote mode).
+- **Real Media & Logo:** Replace temporary `amj-logo-PLACEHOLDER.svg`, `"A"` monogram icons, and 25 temporary `amj-*.webp` images (`docs/IMAGES-TO-REPLACE.md`), and populate `COMPLETED_PROJECTS` when real photos arrive.
+- **Tracking & Email Delivery Env Vars:** Obtain `RESEND_API_KEY`, `NEXT_PUBLIC_GSC_VERIFICATION`, `NEXT_PUBLIC_GA4_ID`, and `NEXT_PUBLIC_ADS_ID` before production launch.
+- **`[VERIFY]` Area-Specific Details:** No landmarks, PIN codes, distances, or apartment society names were guessed on area pages; verify any specific locality landmarks/complexes the client wants highlighted before publishing.

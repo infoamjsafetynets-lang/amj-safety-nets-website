@@ -1,0 +1,235 @@
+import { SITE } from "./data/site";
+
+export { SITE_URL, SITE as BUSINESS } from "./data/site";
+
+// 6 core services for AMJ Safety Net
+export const SERVICES = [
+  {
+    slug: "balcony-safety-nets",
+    title: "Balcony Safety Nets",
+    category: "Safety Nets",
+    shortDesc:
+      "Weather-resistant nylon and HDPE netting fixed from slab ceiling to parapet rail so daylight and cross-ventilation remain open.",
+    icon: "balcony",
+    keywords: [
+      "balcony safety nets hyderabad",
+      "apartment balcony net fitting",
+      "balcony protection mesh",
+    ],
+  },
+  {
+    slug: "children-safety-nets",
+    title: "Children Safety Nets",
+    category: "Safety Nets",
+    shortDesc:
+      "Tightly anchored polymer mesh across balcony parapets, duplex stairs, and open upper landings to reduce fall hazards for kids.",
+    icon: "children",
+    keywords: [
+      "children safety nets hyderabad",
+      "staircase child barrier net",
+      "toddler balcony protection",
+    ],
+  },
+  {
+    slug: "pet-safety-nets",
+    title: "Pet Safety Nets",
+    category: "Safety Nets",
+    shortDesc:
+      "Perimeter-laced balcony and window netting suited for indoor cats and small dogs enjoying fresh air in multi-floor homes.",
+    icon: "pet",
+    keywords: [
+      "pet safety nets hyderabad",
+      "cat balcony barrier net",
+      "pet window safety mesh",
+    ],
+  },
+  {
+    slug: "pigeon-safety-nets",
+    title: "Pigeon Safety Nets",
+    category: "Safety Nets",
+    shortDesc:
+      "Bird-blocking mesh tailored for utility wash bays, sit-outs, window recesses, and AC condenser ledges to deter roosting.",
+    icon: "pigeon",
+    keywords: [
+      "pigeon safety nets hyderabad",
+      "bird barrier balcony net",
+      "utility area pigeon netting",
+    ],
+  },
+  {
+    slug: "balcony-invisible-grills",
+    title: "Balcony Invisible Grills",
+    category: "Invisible Grills",
+    shortDesc:
+      "Slim stainless steel SS316 cables tensioned inside aluminum channel tracks for clear outward sightlines without heavy bars.",
+    icon: "grill",
+    keywords: [
+      "balcony invisible grills hyderabad",
+      "ss316 balcony cable grill",
+      "modern balcony safety wires",
+    ],
+  },
+  {
+    slug: "window-invisible-grills",
+    title: "Window Invisible Grills",
+    category: "Invisible Grills",
+    shortDesc:
+      "Thin coated SS316 safety wires fitted beside sliding and casement windows to keep rooms bright while preventing accidental slips.",
+    icon: "window",
+    keywords: [
+      "window invisible grills hyderabad",
+      "ss316 window safety cables",
+      "apartment window wire grill",
+    ],
+  },
+] as const;
+
+// [CONFIRM WITH CLIENT] Proposed 12 Hyderabad launch localities.
+// All 12 area pages remain noindex & excluded from sitemap until client confirms they actively serve each locality.
+export const AREAS_CONFIRMED = false;
+
+export const LOCATIONS = [
+  {
+    slug: "safety-nets-gachibowli",
+    area: "Gachibowli",
+    desc: "Balcony netting, child and pet mesh, pigeon screens, and SS316 invisible grills across Gachibowli apartments.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-madhapur",
+    area: "Madhapur",
+    desc: "Anti-pigeon balcony screens, family safety nets, and window invisible grills for homes in Madhapur.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-kondapur",
+    area: "Kondapur",
+    desc: "Floor-to-ceiling balcony nets, staircase child barriers, and SS316 cable grills across Kondapur.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-kukatpally",
+    area: "Kukatpally",
+    desc: "Balcony fall protection, utility pigeon netting, and invisible grills for flats and houses in Kukatpally.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-miyapur",
+    area: "Miyapur",
+    desc: "Custom-measured balcony safety nets, pet netting, and window cable grills serving Miyapur.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-manikonda",
+    area: "Manikonda",
+    desc: "Pet-secure balcony enclosures, bird-blocking mesh, and SS316 invisible grills in Manikonda.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-banjara-hills",
+    area: "Banjara Hills",
+    desc: "Discreet SS316 balcony and window invisible grills alongside clear nylon netting in Banjara Hills.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-jubilee-hills",
+    area: "Jubilee Hills",
+    desc: "Architectural invisible grills and terrace safety netting for independent residences in Jubilee Hills.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-kokapet",
+    area: "Kokapet",
+    desc: "High-rise balcony netting and slim SS316 invisible grill assemblies across Kokapet towers.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-secunderabad",
+    area: "Secunderabad",
+    desc: "Veranda pigeon barriers, balcony safety nets, and window invisible grills across Secunderabad.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-kompally",
+    area: "Kompally",
+    desc: "Duplex balcony nets, pet mesh, pigeon screens, and invisible grills for homes in Kompally.",
+    confirmed: false,
+  },
+  {
+    slug: "safety-nets-uppal",
+    area: "Uppal",
+    desc: "Balcony safety netting, child protection mesh, and SS316 window grills across Uppal.",
+    confirmed: false,
+  },
+] as const;
+
+export const FAQS = [
+  {
+    question: "What happens during the free site measurement visit?",
+    answer: `A technician from ${SITE.name} visits your home in ${SITE.city} with sample net coils and SS316 wire profiles. Each balcony, window, or staircase span is measured in person, mounting surfaces are checked, and a written estimate is shared before any installation begins.`,
+  },
+  {
+    question: "How much time does a standard net or invisible grill installation need?",
+    answer:
+      "A single residential balcony or utility pigeon net is typically fitted within two to three hours. Multi-window or full-balcony invisible grill work takes longer because aluminum anchor tracks must be leveled, fastened, and cable-tensioned individually.",
+  },
+  {
+    question: "Will my apartment association permit safety nets or invisible grills?",
+    answer:
+      "Most residential societies accept clear nylon netting and thin SS316 invisible grills because they sit inside balcony boundaries without altering exterior paintwork. Confirming your building management's facade rules beforehand ensures smooth work-pass entry.",
+  },
+  {
+    question: "What routine cleaning do safety nets and invisible grills require?",
+    answer:
+      "Nylon and HDPE nets can be rinsed lightly with water or dusted with a soft brush whenever city dust accumulates. Nylon-coated SS316 invisible grill cables wipe clean quickly using a damp microfiber cloth.",
+  },
+] as const;
+
+export const AMJ_STANDARDS = [
+  {
+    code: "A1",
+    title: "In-Person Span Measurement",
+    detail:
+      "Every railing height, ceiling soffit, and corner return is measured physically on site before quoting any figure.",
+  },
+  {
+    code: "A2",
+    title: "Material Sample Comparison",
+    detail:
+      "Compare nylon monofilament, UV-treated HDPE twine, and coated SS316 steel cables in your own home light.",
+  },
+  {
+    code: "A3",
+    title: "Structural Concrete Anchoring",
+    detail:
+      "Hooks and aluminum channels are drilled into solid RCC beams and structural framing rather than brittle plaster or glass.",
+  },
+  {
+    code: "A4",
+    title: "Direct Call & WhatsApp Desk",
+    detail: `Reach ${SITE.proprietor} and the ${SITE.city} field team directly on ${SITE.phoneDisplay} or ${SITE.secondaryPhoneDisplay} with zero call-center handoffs.`,
+  },
+] as const;
+
+export const SITE_WORKFLOW = [
+  {
+    step: "1",
+    title: "Call or WhatsApp",
+    desc: `Contact ${SITE.phoneDisplay} or send photos of your balcony or windows for initial material guidance.`,
+  },
+  {
+    step: "2",
+    title: "On-Site Survey",
+    desc: "We measure each opening accurately, inspect wall surfaces, and share an itemized estimate on site.",
+  },
+  {
+    step: "3",
+    title: "Clean Fitment",
+    desc: "Stainless anchors or aluminum tracks are installed neatly and laced or tensioned across every edge.",
+  },
+  {
+    step: "4",
+    title: "Final Tension Check",
+    desc: "You inspect perimeter tightness, corner knots, and cleanup together with our installer at handover.",
+  },
+] as const;
