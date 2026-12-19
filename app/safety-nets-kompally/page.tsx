@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { buildMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/data/site";
+import { AREAS_CONFIRMED } from "@/lib/constants";
 import LocationPageTemplate from "@/components/LocationPageTemplate";
 
-// [CONFIRM WITH CLIENT] Proposed launch locality; remains noindex until confirmed.
 export const metadata = buildMetadata({
   title: `Safety Nets in Kompally | ${SITE.name}`,
   description: `Balcony, child, pet & pigeon safety nets plus SS316 invisible grills in Kompally, ${SITE.city}. Call ${SITE.phoneDisplay}.`,
   path: "/safety-nets-kompally",
-  noindex: true,
+  noindex: !AREAS_CONFIRMED,
   keywords: ["safety nets kompally", "balcony safety nets kompally", "invisible grills kompally"],
 });
 

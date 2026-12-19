@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { buildMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/data/site";
+import { AREAS_CONFIRMED } from "@/lib/constants";
 import LocationPageTemplate from "@/components/LocationPageTemplate";
 
-// [CONFIRM WITH CLIENT] Proposed launch locality; remains noindex until confirmed.
 export const metadata = buildMetadata({
-  title: `Invisible Grills & Safety Nets in Banjara Hills | ${SITE.name}`,
+  title: `Safety Nets & Grills in Banjara Hills | ${SITE.name}`,
   description: `Discreet SS316 invisible grills and balcony safety nets in Banjara Hills, ${SITE.city}. Measured on site. Call ${SITE.phoneDisplay}.`,
   path: "/safety-nets-banjara-hills",
-  noindex: true,
+  noindex: !AREAS_CONFIRMED,
   keywords: ["invisible grills banjara hills", "safety nets banjara hills", "balcony grills banjara hills"],
 });
 

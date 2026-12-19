@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { buildMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/data/site";
+import { AREAS_CONFIRMED } from "@/lib/constants";
 import LocationPageTemplate from "@/components/LocationPageTemplate";
 
-// [CONFIRM WITH CLIENT] Proposed launch locality; remains noindex until confirmed.
 export const metadata = buildMetadata({
   title: `Kokapet Balcony Nets & SS316 Grills | ${SITE.name}`,
   description: `Glass-railing-safe SS316 wires and UV polymer netting measured on site in Kokapet, ${SITE.city}. Dial ${SITE.phoneDisplay}.`,
   path: "/safety-nets-kokapet",
-  noindex: true,
+  noindex: !AREAS_CONFIRMED,
   keywords: ["kokapet balcony netting", "kokapet ss316 wire grills", "amj safety net kokapet"],
 });
 

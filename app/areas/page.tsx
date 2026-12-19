@@ -34,10 +34,10 @@ export default function AreasHubPage() {
             Mobile Measuring Crew
           </span>
           <h1 className="font-heading text-4xl md:text-5xl font-extrabold mb-5 tracking-tight">
-            Where {SITE.name} Travels in {SITE.city}
+            Where {SITE.name} Travels Around {SITE.city}
           </h1>
           <p className="text-lg text-[#E8F3F6] max-w-2xl mx-auto leading-relaxed">
-            Our field installers travel directly to apartments and independent houses throughout {SITE.serviceRegion}. Every locality below is a visiting service zone—not a storefront or branch.
+            Our field installers dispatch from Kharmanghat across an approximate 50 km radius covering apartments and independent houses throughout {SITE.city}. Every locality below is a visiting service zone—not a storefront or branch.
           </p>
         </div>
       </section>

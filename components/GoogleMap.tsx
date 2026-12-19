@@ -15,7 +15,7 @@ export default function GoogleMap() {
               {SITE.address}
             </h2>
             <p className="text-sm text-[#4B5563] mt-2 leading-relaxed max-w-xl">
-              {SITE.name} sends measuring technicians directly to apartments and independent houses across {SITE.city}—every listed locality is a mobile service area.
+              {SITE.name} dispatches measuring technicians directly from Kharmanghat across an approximate 50 km radius in Greater {SITE.city}—every listed locality is a mobile service area.
             </p>
             {SITE.hours && <p className="text-xs text-[#4B5563] mt-2 font-semibold">{SITE.hours}</p>}
           </div>

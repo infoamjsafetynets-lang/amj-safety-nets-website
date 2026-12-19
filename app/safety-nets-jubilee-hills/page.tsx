@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { buildMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/data/site";
+import { AREAS_CONFIRMED } from "@/lib/constants";
 import LocationPageTemplate from "@/components/LocationPageTemplate";
 
-// [CONFIRM WITH CLIENT] Proposed launch locality; remains noindex until confirmed.
 export const metadata = buildMetadata({
-  title: `Invisible Grills & Safety Nets in Jubilee Hills | ${SITE.name}`,
+  title: `Safety Nets & Grills in Jubilee Hills | ${SITE.name}`,
   description: `Custom SS316 invisible grills and safety nets for villas and flats in Jubilee Hills, ${SITE.city}. Call ${SITE.phoneDisplay}.`,
   path: "/safety-nets-jubilee-hills",
-  noindex: true,
+  noindex: !AREAS_CONFIRMED,
   keywords: ["invisible grills jubilee hills", "safety nets jubilee hills", "terrace net jubilee hills"],
 });
 

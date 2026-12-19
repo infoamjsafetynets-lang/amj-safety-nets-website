@@ -162,82 +162,123 @@ export const SERVICES = [
   },
 ] as const;
 
-// [CONFIRM WITH CLIENT] Proposed 12 Hyderabad launch localities.
-// All 12 area pages remain noindex & excluded from sitemap until client confirms they actively serve each locality.
-export const AREAS_CONFIRMED = false;
+// Confirmed Greater Hyderabad service localities within ~50 km of Kharmanghat.
+export const AREAS_CONFIRMED = true;
 
 export const LOCATIONS = [
   {
     slug: "safety-nets-gachibowli",
     area: "Gachibowli",
     desc: "Balcony netting, child and pet mesh, pigeon screens, and SS316 invisible grills across Gachibowli apartments.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-madhapur",
     area: "Madhapur",
     desc: "Anti-pigeon balcony screens, family safety nets, and window invisible grills for homes in Madhapur.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-kondapur",
     area: "Kondapur",
     desc: "Floor-to-ceiling balcony nets, staircase child barriers, and SS316 cable grills across Kondapur.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-kukatpally",
     area: "Kukatpally",
     desc: "Balcony fall protection, utility pigeon netting, and invisible grills for flats and houses in Kukatpally.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-miyapur",
     area: "Miyapur",
     desc: "Custom-measured balcony safety nets, pet netting, and window cable grills serving Miyapur.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-manikonda",
     area: "Manikonda",
     desc: "Pet-secure balcony enclosures, bird-blocking mesh, and SS316 invisible grills in Manikonda.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-banjara-hills",
     area: "Banjara Hills",
     desc: "Discreet SS316 balcony and window invisible grills alongside clear nylon netting in Banjara Hills.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-jubilee-hills",
     area: "Jubilee Hills",
     desc: "Architectural invisible grills and terrace safety netting for independent residences in Jubilee Hills.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-kokapet",
     area: "Kokapet",
     desc: "High-rise balcony netting and slim SS316 invisible grill assemblies across Kokapet towers.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-secunderabad",
     area: "Secunderabad",
     desc: "Veranda pigeon barriers, balcony safety nets, and window invisible grills across Secunderabad.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-kompally",
     area: "Kompally",
     desc: "Duplex balcony nets, pet mesh, pigeon screens, and invisible grills for homes in Kompally.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     slug: "safety-nets-uppal",
     area: "Uppal",
     desc: "Balcony safety netting, child protection mesh, and SS316 window grills across Uppal.",
-    confirmed: false,
+    confirmed: true,
+  },
+  {
+    slug: "safety-nets-kharmanghat",
+    area: "Kharmanghat",
+    desc: "Base service corridor for balcony safety nets, invisible grills, pigeon mesh, and utility installations across Kharmanghat.",
+    confirmed: true,
+  },
+  {
+    slug: "safety-nets-lb-nagar",
+    area: "LB Nagar",
+    desc: "Balcony safety nets, anti-bird protection, and SS316 invisible grills for LB Nagar apartments and independent houses.",
+    confirmed: true,
+  },
+  {
+    slug: "safety-nets-dilsukhnagar",
+    area: "Dilsukhnagar",
+    desc: "Custom-measured balcony safety netting, pigeon nets, and cloth drying hangers in Dilsukhnagar.",
+    confirmed: true,
+  },
+  {
+    slug: "safety-nets-vanasthalipuram",
+    area: "Vanasthalipuram",
+    desc: "Child safety nets, pet protection mesh, and balcony invisible grills across Vanasthalipuram.",
+    confirmed: true,
+  },
+  {
+    slug: "safety-nets-nagole",
+    area: "Nagole",
+    desc: "High-rise balcony safety nets, duct nets, and invisible grill fitting across Nagole residential townships.",
+    confirmed: true,
+  },
+  {
+    slug: "safety-nets-attapur",
+    area: "Attapur",
+    desc: "Pigeon protection nets, pet enclosures, and window invisible grills for Attapur apartments.",
+    confirmed: true,
+  },
+  {
+    slug: "safety-nets-sainikpuri",
+    area: "Sainikpuri",
+    desc: "Balcony nets, monkey protection, bird spikes, and SS316 grills across Sainikpuri and Kapra surroundings.",
+    confirmed: true,
   },
 ] as const;
 

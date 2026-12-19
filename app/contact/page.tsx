@@ -140,7 +140,7 @@ export default function ContactPage() {
                 <p className="text-base font-extrabold text-[#1F2933]">{SITE.name}</p>
                 <p className="text-sm font-semibold text-[#1F2933] mt-0.5">Proprietor: {SITE.proprietor}</p>
                 <p className="text-xs text-[#4B5563] mt-1 leading-relaxed">
-                  Service Region: {SITE.address} (mobile measurement visits)
+                  Base Corridor: {SITE.address} &middot; Coverage: {SITE.serviceRegion}
                 </p>
               </div>
             </div>

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SERVICES, LOCATIONS, AREAS_CONFIRMED } from "@/lib/constants";
 import { SITE } from "@/lib/data/site";
 import { getPublishableProjects } from "@/lib/data/projects";
+import { AREA_COMBOS, isComboIndexable } from "@/lib/data/area-combos";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE.url;
@@ -30,10 +31,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog/child-and-pet-balcony-safety",
   ];
 
-  // Unconfirmed area pages are noindex and excluded from sitemap until client confirms localities
+  // Confirmed Greater Hyderabad service areas & priority area×service combo routes
   const confirmedLocations = AREAS_CONFIRMED
     ? LOCATIONS.filter((loc) => loc.confirmed)
     : [];
+
+  const confirmedCombos = AREA_COMBOS.filter((combo) =>
+    isComboIndexable(combo.areaKey),
+  );
 
   const publishedProjects = getPublishableProjects();
 
@@ -55,6 +60,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+    })),
+    ...confirmedCombos.map((combo) => ({
+      url: `${baseUrl}/areas/${combo.areaKey}/${combo.serviceSlug}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
     })),
     ...publishedProjects.map((p) => ({
       url: `${baseUrl}/projects/${p.slug}`,

@@ -22,7 +22,10 @@ const bodyFont = Manrope({
   display: "swap",
 });
 
-const gscToken = (process.env.NEXT_PUBLIC_GSC_VERIFICATION || "").trim();
+const gscToken = (
+  process.env.NEXT_PUBLIC_GSC_VERIFICATION ||
+  "q9hIjQU5Fzh8viLqnC_A9hA6J-vu1s7LLzMh490gJR4"
+).trim();
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),

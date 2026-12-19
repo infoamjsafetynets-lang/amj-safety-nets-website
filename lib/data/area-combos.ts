@@ -24,9 +24,9 @@ export const PRIORITY_AREAS: Record<
   PriorityAreaKey,
   { name: string; route: string; confirmed: boolean }
 > = {
-  gachibowli: { name: "Gachibowli", route: "/safety-nets-gachibowli", confirmed: false },
-  kondapur: { name: "Kondapur", route: "/safety-nets-kondapur", confirmed: false },
-  kukatpally: { name: "Kukatpally", route: "/safety-nets-kukatpally", confirmed: false },
+  gachibowli: { name: "Gachibowli", route: "/safety-nets-gachibowli", confirmed: true },
+  kondapur: { name: "Kondapur", route: "/safety-nets-kondapur", confirmed: true },
+  kukatpally: { name: "Kukatpally", route: "/safety-nets-kukatpally", confirmed: true },
 };
 
 export const AREA_COMBOS: readonly AreaComboEntry[] = [
