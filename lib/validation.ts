@@ -63,7 +63,7 @@ export function validateLeadInput(input: LeadPayloadInput): LeadValidationResult
   const svcRaw = typeof input.service === "string" ? input.service.trim() : "";
   const matchedSvc = SERVICES.find((item) => item.slug === svcRaw || item.title === svcRaw);
   if (!matchedSvc) {
-    errs.service = "Select one of our six safety net or invisible grill options.";
+    errs.service = "Select one of our 12 safety net, grill, or utility service options.";
   }
 
   const areaRaw = typeof input.locality === "string" ? input.locality.trim() : "";

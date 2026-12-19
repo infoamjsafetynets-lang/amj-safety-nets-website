@@ -29,12 +29,12 @@ Items marked `[CONFIRM WITH CLIENT]` or `[VERIFY]` remain hidden, disabled, or `
   11. Kompally (`/safety-nets-kompally`)
   12. Uppal (`/safety-nets-uppal`)
   -> Confirm which localities the client genuinely serves (remove any not served, then set `AREAS_CONFIRMED = true` and `confirmed: true` to index and include in `sitemap.xml`).
-- **Services Confirmation:** Confirm whether the 6 core services match all offerings or if any should be added/removed.
+- **Services Confirmation:** Expanded to 12 confirmed services (`Balcony`, `Children`, `Pet`, `Pigeon`, `Duct Area`, `Monkey`, `Balcony Invisible Grills`, `Window Invisible Grills`, `Anti-Bird Spikes`, `Ceiling Cloth Hangers`, `Sports Nets`, `Cricket Practice Nets`) — confirm if any further edits are needed.
 
 ## 4. Claims, Pricing, Media & Tracking `[CONFIRM WITH CLIENT]` / `[VERIFY]`
 - **Warranty Years & Terms:** Currently `null` / `false` (hidden).
 - **Promotional Offers:** Currently `active: false` (hidden).
 - **Per-sq.ft Rate Card:** Currently `PRICING_CONFIRMED = false` (WhatsApp-quote mode).
-- **Real Media & Logo:** Replace temporary `amj-logo-PLACEHOLDER.svg`, `"A"` monogram icons, and 25 temporary `amj-*.webp` images (`docs/IMAGES-TO-REPLACE.md`), and populate `COMPLETED_PROJECTS` when real photos arrive.
+- **Real Media & Logo:** Real brand logo is now live at `public/images/logo/amj-logo.webp`. Temporary `"A"` monogram icons, OG image, and 34 temporary `amj-*-hyderabad-*.webp` reference photos (`docs/IMAGES-TO-REPLACE.md`) should still be replaced as field photos arrive, and `COMPLETED_PROJECTS` populated when customer permission is granted.
 - **Tracking & Email Delivery Env Vars:** Obtain `RESEND_API_KEY`, `NEXT_PUBLIC_GSC_VERIFICATION`, `NEXT_PUBLIC_GA4_ID`, and `NEXT_PUBLIC_ADS_ID` before production launch.
 - **`[VERIFY]` Area-Specific Details:** No landmarks, PIN codes, distances, or apartment society names were guessed on area pages; verify any specific locality landmarks/complexes the client wants highlighted before publishing.

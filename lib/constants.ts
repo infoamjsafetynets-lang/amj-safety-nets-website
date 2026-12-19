@@ -2,7 +2,7 @@ import { SITE } from "./data/site";
 
 export { SITE_URL, SITE as BUSINESS } from "./data/site";
 
-// 6 core services for AMJ Safety Net
+// 12 residential, utility, and sports services for AMJ Safety Net
 export const SERVICES = [
   {
     slug: "balcony-safety-nets",

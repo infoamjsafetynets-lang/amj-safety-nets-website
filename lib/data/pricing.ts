@@ -11,7 +11,7 @@ export interface ServiceEstimateRange {
   unit: "sq.ft";
 }
 
-// 6 confirmed core services
+// 12 service pricing slots (null until per-sq.ft rate card is confirmed)
 export const SERVICE_ESTIMATE_RANGES: Record<string, ServiceEstimateRange> = {
   "balcony-safety-nets": { min: null, max: null, unit: "sq.ft" },
   "children-safety-nets": { min: null, max: null, unit: "sq.ft" },

@@ -5,7 +5,7 @@
 ## 1. Brand & Social Placeholder Graphics
 | File | Purpose |
 | :--- | :--- |
-| `public/images/logo/amj-logo.webp` | Client brand logo (`600×195` transparent WebP) used in `components/Logo.tsx` and JSON-LD (replaced placeholder SVG) |
+| `public/images/logo/amj-logo.webp` | Client brand logo (`680×146` transparent WebP) used in `components/Logo.tsx` and JSON-LD (replaced placeholder SVG) |
 | `public/favicon.ico`, `public/favicon-16x16.png`, `public/favicon-32x32.png`, `public/apple-touch-icon.png`, `public/icon-512x512.png` | Temporary `"A"` monogram icon set in Deep Ocean & Coral |
 | `public/images/amj-og-image.png` | `1200x630` Open Graph & Twitter preview card |
 

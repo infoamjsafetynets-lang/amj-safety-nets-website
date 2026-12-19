@@ -17,8 +17,8 @@ export default function Logo({
 }: BrandMarkProps) {
   const imgSizing =
     size === "sm"
-      ? "h-[42px] w-auto max-w-[160px] object-contain"
-      : "h-[44px] sm:h-[50px] lg:h-[56px] w-auto max-w-[155px] sm:max-w-[180px] lg:max-w-[205px] object-contain";
+      ? "h-[38px] w-auto max-w-[180px] object-contain"
+      : "h-[40px] sm:h-[44px] lg:h-[50px] w-auto max-w-[190px] sm:max-w-[210px] lg:max-w-[235px] object-contain";
 
   const frameStyle =
     tone === "on-dark"
@@ -30,9 +30,9 @@ export default function Logo({
       <Image
         src="/images/logo/amj-logo.webp"
         alt={`${SITE.name} — ${SITE.city}`}
-        width={600}
-        height={195}
-        sizes="(max-width: 640px) 155px, (max-width: 1024px) 180px, 205px"
+        width={680}
+        height={146}
+        sizes="(max-width: 640px) 190px, (max-width: 1024px) 210px, 235px"
         priority={priority}
         className={imgSizing}
       />

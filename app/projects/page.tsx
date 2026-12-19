@@ -93,9 +93,9 @@ export default function ProjectsPage() {
                 <Link href="/gallery" className="text-[#0B4F6C] font-bold hover:underline">
                   reference netting &amp; grill profiles
                 </Link>{" "}
-                or explore our{" "}
-                <Link href="/balcony-safety-nets" className="text-[#0B4F6C] font-bold hover:underline">
-                  six core services
+                or explore{" "}
+                <Link href="/#services" className="text-[#0B4F6C] font-bold hover:underline">
+                  all 12 AMJ services
                 </Link>
                 .
               </p>

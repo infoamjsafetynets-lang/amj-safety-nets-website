@@ -76,7 +76,7 @@ export default function AboutPage() {
                 {[
                   { title: "Proprietor", sub: SITE.proprietor },
                   { title: "Location", sub: SITE.serviceRegion },
-                  { title: "6 Core Lines", sub: "Nets & SS316 grills" },
+                  { title: "12 Service Lines", sub: "Nets, grills & utility" },
                   { title: "On-Site Check", sub: "Before quoting" },
                 ].map((card) => (
                   <div

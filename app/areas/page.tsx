@@ -81,7 +81,7 @@ export default function AreasHubPage() {
       <section className="py-14 bg-[#FAFAFA] border-t border-gray-200/70">
         <div className="max-w-5xl mx-auto px-4 text-center">
           <h2 className="font-heading text-2xl font-extrabold text-[#1F2933] mb-6 tracking-tight">
-            Six Services Installed Across Every Locality
+            {SERVICES.length} Services Installed Across Every Locality
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             {SERVICES.map((item) => (
