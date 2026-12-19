@@ -155,7 +155,7 @@ export default function HeroSlider() {
         );
       })}
 
-      <div className="absolute inset-0 bg-gradient-to-r from-[#07384D]/88 via-[#0B4F6C]/62 to-[#0B4F6C]/25 z-20 pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#07384D]/55 via-[#07384D]/18 via-50% to-transparent z-20 pointer-events-none" />
 
       <button
         type="button"
@@ -211,14 +211,14 @@ export default function HeroSlider() {
             </span>
           </p>
 
-          <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-white leading-[1.12] mb-5 tracking-tight">
+          <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold text-white leading-[1.12] mb-5 tracking-tight drop-shadow-[0_2px_10px_rgba(7,56,77,0.75)]">
             Balcony Netting &amp; Cable Grills Across{" "}
             <span className="text-[#E8F3F6] underline decoration-[#F26B5B] decoration-4 underline-offset-8">
               {SITE.city}
             </span>
           </h1>
 
-          <p className="text-base sm:text-lg text-[#E8F3F6] mb-8 leading-relaxed max-w-xl">
+          <p className="text-base sm:text-lg text-white mb-8 leading-relaxed max-w-xl drop-shadow-[0_1px_6px_rgba(7,56,77,0.85)]">
             {SITE.name} fits balcony, child, pet, monkey, duct, and sports nets alongside SS316 invisible grills, anti-bird spikes, and ceiling cloth hangers across {SITE.city}.
           </p>
 
@@ -247,7 +247,7 @@ export default function HeroSlider() {
             </Link>
           </div>
 
-          <ul className="flex flex-wrap gap-x-5 gap-y-2 mt-8 text-[#E8F3F6] text-xs sm:text-sm font-medium">
+          <ul className="flex flex-wrap gap-x-5 gap-y-2 mt-8 text-white text-xs sm:text-sm font-semibold drop-shadow-[0_1px_6px_rgba(7,56,77,0.85)]">
             {["On-Site Measuring", "Compare Coils & Wires", "RCC Concrete Hooks", "Zero-Pressure Quote"].map((point) => (
               <li key={point} className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#F26B5B]" aria-hidden="true" />

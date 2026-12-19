@@ -37,7 +37,7 @@ export function generateLocalBusinessSchema() {
     description: ORG.description,
     telephone: [ORG.phoneDisplay, ORG.secondaryPhoneDisplay],
     ...(ORG.email ? { email: ORG.email } : {}),
-    logo: `${ORG.url}/images/logo/amj-logo-PLACEHOLDER.svg`,
+    logo: `${ORG.url}/images/logo/amj-logo.webp`,
     image: `${ORG.url}/images/amj-og-image.png`,
     address: postalFields,
     ...(ORG.founderConfirmed
